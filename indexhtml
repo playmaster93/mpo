@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Page personnelle de Guy-Serge — économie, analyse de données et développement web." />
+  <title>Guy-Serge — À propos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header role="banner">
+      <h1>Bienvenue sur ma page</h1>
+    </header>
+
+    <main role="main" aria-labelledby="about-heading">
+      <section class="card" aria-labelledby="about-heading">
+        <h2 id="about-heading">À propos de moi</h2>
+        <p><strong>Je m'appelle Guy-Serge.</strong> J'ai un parcours en économie et je m'intéresse à l'analyse de données, au développement web et aux solutions numériques.</p>
+      </section>
+
+      <section class="card" aria-labelledby="passion-heading">
+        <h2 id="passion-heading">Ma passion</h2>
+        <p>Je relie l'économie et la technologie pour créer des solutions utiles aux entreprises locales. J'aime apprendre de nouveaux langages et automatiser des tâches.</p>
+
+        <div class="actions">
+          <button id="cta" type="button" aria-controls="message">Cliquez-moi</button>
+          <p id="message" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <noscript>
+          <p>JavaScript est désactivé. Merci d'avoir visité ma page !</p>
+        </noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Guy-Serge</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('cta').addEventListener('click', function () {
+      document.getElementById('message').textContent = "Merci d'avoir visité ma page ! 🚀";
+    });
+  </script>
+</body>
+</html>
